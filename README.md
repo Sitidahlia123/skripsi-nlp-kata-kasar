@@ -1,0 +1,1 @@
+# skripsi-nlp-kata-kasar
